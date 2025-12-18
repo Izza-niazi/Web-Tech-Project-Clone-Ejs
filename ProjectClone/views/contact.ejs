@@ -1,81 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact Us - Library</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Lato:wght@300;400;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="stylesheet" href="./styles.css" />
-    <link rel="stylesheet" href="./contact.css" />
-  </head>
+<%- include('partials/head', { title: typeof title !== 'undefined' ? title : 'Contact Us - Library', includeBootstrap: typeof includeBootstrap !== 'undefined' ? includeBootstrap : true, includeContactCSS: typeof includeContactCSS !== 'undefined' ? includeContactCSS : true }) %>
   <body>
-    <!-- Desktop Sidebar -->
-    <aside class="sidebar">
-      <div class="logo">
-        <svg
-          class="logo-icon"
-          viewBox="0 0 64 20"
-          xmlns="http://www.w3.org/2000/svg"
-          aria-hidden="true"
-        >
-          <rect x="6" y="2" width="8" height="16" fill="#fff" />
-          <rect x="28" y="2" width="8" height="16" fill="#fff" />
-          <rect x="50" y="2" width="8" height="16" fill="#fff" />
-        </svg>
-        <div class="logo-name">LIBRARY</div>
-        <div class="logo-subtitle">BETHEME LAYOUT</div>
-      </div>
-      <nav class="nav-menu">
-        <a class="nav-link" href="index.html">Home</a>
-        <a class="nav-link" href="#">History</a>
-        <a class="nav-link" href="#">Our Collections</a>
-        <a class="nav-link" href="#">Events</a>
-        <a class="nav-link active" href="contact.html">Contact Us</a>
-      </nav>
-    </aside>
-
-    <!-- Mobile Navigation -->
-    <input id="mobileMenuToggle" type="checkbox" hidden />
-    <header class="mobile-header">
-      <div class="mobile-logo">
-        <svg
-          width="28"
-          height="16"
-          viewBox="0 0 64 20"
-          xmlns="http://www.w3.org/2000/svg"
-          aria-hidden="true"
-        >
-          <rect x="6" y="2" width="8" height="16" fill="#fff" />
-          <rect x="28" y="2" width="8" height="16" fill="#fff" />
-          <rect x="50" y="2" width="8" height="16" fill="#fff" />
-        </svg>
-        <div>LIBRARY</div>
-      </div>
-      <label
-        class="mobile-menu-button"
-        for="mobileMenuToggle"
-        aria-label="Toggle menu"
-      >
-        <span></span><span></span><span></span>
-      </label>
-    </header>
-
-    <label for="mobileMenuToggle" class="mobile-overlay"></label>
-    <nav class="mobile-menu">
-      <a class="mobile-link" href="index.html">Home</a>
-      <a class="mobile-link" href="#">History</a>
-      <a class="mobile-link" href="#">Our Collections</a>
-      <a class="mobile-link" href="#">Events</a>
-      <a class="mobile-link active" href="contact.html">Contact Us</a>
-    </nav>
+    <%- include('partials/header') %>
 
     <!-- Main Content -->
     <main>
@@ -184,8 +109,9 @@
       </div>
     </main>
 
-    <!-- jquery validation -->
+    <%- include('partials/footer') %>
 
+    <!-- jquery validation -->
     <script>
       $(function () {
         function invalidate($field) {

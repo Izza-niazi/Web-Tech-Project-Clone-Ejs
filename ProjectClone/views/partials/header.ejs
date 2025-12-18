@@ -1,0 +1,60 @@
+<!-- sidebar -->
+<aside class="sidebar">
+  <div class="logo">
+    <svg
+      class="logo-icon"
+      viewBox="0 0 64 20"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <rect x="6" y="2" width="8" height="16" fill="#fff" />
+      <rect x="28" y="2" width="8" height="16" fill="#fff" />
+      <rect x="50" y="2" width="8" height="16" fill="#fff" />
+    </svg>
+    <div class="logo-name">LIBRARY</div>
+    <div class="logo-subtitle">BETHEME LAYOUT</div>
+  </div>
+  <nav class="nav-menu">
+    <a class="nav-link <%= currentPage === 'home' ? 'active' : '' %>" href="/">Home</a>
+    <a class="nav-link" href="#">History</a>
+    <a class="nav-link" href="#">Our Collections</a>
+    <a class="nav-link" href="#">Events</a>
+    <a class="nav-link <%= currentPage === 'contact' ? 'active' : '' %>" href="/contact">Contact Us</a>
+  </nav>
+</aside>
+
+<!-- mobile nav -->
+<input id="mobileMenuToggle" type="checkbox" hidden />
+<header class="mobile-header">
+  <div class="mobile-logo">
+    <svg
+      width="28"
+      height="16"
+      viewBox="0 0 64 20"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <rect x="6" y="2" width="8" height="16" fill="#fff" />
+      <rect x="28" y="2" width="8" height="16" fill="#fff" />
+      <rect x="50" y="2" width="8" height="16" fill="#fff" />
+    </svg>
+    <div>LIBRARY</div>
+  </div>
+  <label
+    class="mobile-menu-button"
+    for="mobileMenuToggle"
+    aria-label="Toggle menu"
+  >
+    <span></span><span></span><span></span>
+  </label>
+</header>
+
+<label for="mobileMenuToggle" class="mobile-overlay"></label>
+<nav class="mobile-menu">
+  <a class="mobile-link <%= currentPage === 'home' ? 'active' : '' %>" href="/">Home</a>
+  <a class="mobile-link" href="#">History</a>
+  <a class="mobile-link" href="#">Our Collections</a>
+  <a class="mobile-link" href="#">Events</a>
+  <a class="mobile-link <%= currentPage === 'contact' ? 'active' : '' %>" href="/contact">Contact Us</a>
+</nav>
+

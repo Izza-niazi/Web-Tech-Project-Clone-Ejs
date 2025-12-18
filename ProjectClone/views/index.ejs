@@ -1,74 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Library — Home</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Lato:wght@300;400;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
+<%- include('partials/head', { title: typeof title !== 'undefined' ? title : 'Library — Home' }) %>
   <body>
-    <!-- sidebar -->
-    <aside class="sidebar">
-      <div class="logo">
-        <svg
-          class="logo-icon"
-          viewBox="0 0 64 20"
-          xmlns="http://www.w3.org/2000/svg"
-          aria-hidden="true"
-        >
-          <rect x="6" y="2" width="8" height="16" fill="#fff" />
-          <rect x="28" y="2" width="8" height="16" fill="#fff" />
-          <rect x="50" y="2" width="8" height="16" fill="#fff" />
-        </svg>
-        <div class="logo-name">LIBRARY</div>
-        <div class="logo-subtitle">BETHEME LAYOUT</div>
-      </div>
-      <nav class="nav-menu">
-        <a class="nav-link active" href="index.html">Home</a>
-        <a class="nav-link" href="#">History</a>
-        <a class="nav-link" href="#">Our Collections</a>
-        <a class="nav-link" href="#">Events</a>
-        <a class="nav-link" href="contact.html">Contact Us</a>
-      </nav>
-    </aside>
-
-    <!-- mobile nav -->
-    <input id="mobileMenuToggle" type="checkbox" />
-    <header class="mobile-header">
-      <div>
-        <svg
-          width="28"
-          height="16"
-          viewBox="0 0 64 20"
-          xmlns="http://www.w3.org/2000/svg"
-          aria-hidden="true"
-        >
-          <rect x="6" y="2" width="8" height="16" fill="#fff" />
-          <rect x="28" y="2" width="8" height="16" fill="#fff" />
-          <rect x="50" y="2" width="8" height="16" fill="#fff" />
-        </svg>
-        <div>LIBRARY</div>
-      </div>
-      <label
-        class="mobile-menu-button"
-        for="mobileMenuToggle"
-        aria-label="Toggle menu"
-      >
-        <span></span><span></span><span></span>
-      </label>
-    </header>
-
-    <nav class="mobile-menu">
-      <a class="mobile-link active" href="index.html">Home</a>
-      <a class="mobile-link" href="#">History</a>
-      <a class="mobile-link" href="#">Our Collections</a>
-      <a class="mobile-link" href="#">Events</a>
-      <a class="mobile-link" href="contact.html">Contact Us</a>
-    </nav>
+    <%- include('partials/header') %>
 
     <!-- main content -->
     <main class="main-content">
@@ -89,7 +21,7 @@
       <section class="section">
         <div class="container">
           <div class="section-header">
-            <img src="./assets/images/home_library_heading.png" alt="" />
+            <img src="/assets/images/home_library_heading.png" alt="" />
             <h2 class="section-title">100 YEARS OF TRADITION</h2>
           </div>
           <div class="two-columns">
@@ -114,11 +46,11 @@
         <div>
           <div class="gallery-grid">
             <img
-              src="./assets/images/home_library_img1.jpg"
+              src="/assets/images/home_library_img1.jpg"
               alt="Encyclopedia spines on a shelf"
             />
             <img
-              src="./assets/images/home_library_img2.jpg"
+              src="/assets/images/home_library_img2.jpg"
               alt="Person reading an open book"
             />
           </div>
@@ -160,11 +92,11 @@
             </div>
             <div class="book-covers">
               <img
-                src="./assets/images/home_library_book_1.png"
+                src="/assets/images/home_library_book_1.png"
                 alt="Book cover 1"
               />
               <img
-                src="./assets/images/home_library_book_2.png"
+                src="/assets/images/home_library_book_2.png"
                 alt="Book cover 2"
               />
             </div>
@@ -185,7 +117,7 @@
       <section class="section">
         <div class="container">
           <div class="section-header">
-            <img src="./assets/images/home_library_heading.png" alt="" />
+            <img src="/assets/images/home_library_heading.png" alt="" />
             <h2 class="section-title">EVENTS</h2>
             <p class="section-intro">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nisi
@@ -197,7 +129,7 @@
             <div class="event">
               <img
                 class="event-icon"
-                src="./assets/images/home_library_list_1.png"
+                src="/assets/images/home_library_list_1.png"
                 alt=""
                 width="50"
                 height="50"
@@ -214,7 +146,7 @@
             <div class="event">
               <img
                 class="event-icon"
-                src="./assets/images/home_library_list_4.png"
+                src="/assets/images/home_library_list_4.png"
                 alt=""
                 width="50"
                 height="50"
@@ -230,7 +162,7 @@
             <div class="event">
               <img
                 class="event-icon"
-                src="./assets/images/home_library_list_2.png"
+                src="/assets/images/home_library_list_2.png"
                 alt=""
                 width="50"
                 height="50"
@@ -246,7 +178,7 @@
             <div class="event">
               <img
                 class="event-icon"
-                src="./assets/images/home_library_list_5.png"
+                src="/assets/images/home_library_list_5.png"
                 alt=""
                 width="50"
                 height="50"
@@ -262,7 +194,7 @@
             <div class="event">
               <img
                 class="event-icon"
-                src="./assets/images/home_library_list_3.png"
+                src="/assets/images/home_library_list_3.png"
                 alt=""
                 width="50"
                 height="50"
@@ -278,7 +210,7 @@
             <div class="event">
               <img
                 class="event-icon"
-                src="./assets/images/home_library_list_6.png"
+                src="/assets/images/home_library_list_6.png"
                 alt=""
                 width="50"
                 height="50"
@@ -295,21 +227,8 @@
         </div>
       </section>
 
-      <!-- footer -->
-      <footer class="footer">
-        <div class="footer-social">
-          <a href="#" aria-label="Facebook">f</a>
-          <a href="#" aria-label="Google+">g+</a>
-          <a href="#" aria-label="Twitter">t</a>
-          <a href="#" aria-label="Pinterest">p</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-        </div>
-        <div class="footer-copyright">
-          ©️ 2025 Betheme by <a href="#" class="link-gold">Muffin group</a> |
-          All Rights Reserved | Powered by
-          <a href="#" class="link-gold">WordPress</a>
-        </div>
-      </footer>
+      <%- include('partials/footer') %>
     </main>
   </body>
 </html>
+
