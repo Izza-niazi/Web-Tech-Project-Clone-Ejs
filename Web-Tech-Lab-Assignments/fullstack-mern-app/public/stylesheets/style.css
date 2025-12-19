@@ -1,0 +1,120 @@
+body {
+  background-color: #121212;
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+}
+
+.text-pink {
+  color: #ff2d95 !important;
+}
+
+.bg-dark {
+  background-color: #1e1e1e !important;
+}
+
+.btn-pink {
+  background-color: #ff2d95;
+  color: #fff;
+  border: none;
+}
+
+.btn-pink:hover {
+  background-color: #e02584;
+  color: #fff;
+}
+
+.pagination .page-link {
+  border-radius: 0.25rem;
+}
+
+.pagination .page-item.active .page-link {
+  background-color: #ff2d95;
+  border-color: #ff2d95;
+  color: #fff;
+}
+
+.pagination .page-link {
+  border-color: #ff2d95;
+  color: #ff2d95;
+}
+
+dl dt {
+  font-weight: 600;
+}
+
+dl dd {
+  margin-bottom: 0.5rem;
+}
+
+
+.table {
+  border-collapse: separate;
+  border-spacing: 0 0.5rem;
+}
+
+.table th,
+.table td {
+  border: none;
+  padding: 0.75rem 1rem;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #2a2a2a;
+  cursor: pointer;
+}
+
+.bg-dark {
+  background-color: #1e1e1e !important;
+}
+
+.bg-secondary {
+  background-color: #1b1b1b !important;
+}
+
+.text-pink {
+  color: #ff2d95 !important;
+}
+
+.navbar {
+  background-color: #1e1e1e !important;
+}
+
+.navbar .navbar-brand {
+  color: #ff2d95 !important;
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #ff2d95 !important;
+}
+
+.navbar-toggler {
+  border-color: #ff2d95 !important;
+}
+
+.navbar-toggler-icon {
+  background-color: #ff2d95;
+  border-radius: 2px;
+}
+
+.footer {
+  background-color: #1e1e1e;
+  border-top: 1px solid #2a2a2a;
+  margin-top: auto;
+}
+
+.footer hr {
+  border-color: #2a2a2a;
+  opacity: 1;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link[aria-current="page"] {
+  color: #ff2d95 !important;
+  font-weight: 600;
+}

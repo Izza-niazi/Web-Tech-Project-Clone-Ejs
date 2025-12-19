@@ -1,0 +1,86 @@
+<h1 class="text-pink mb-4"><%= pagetitle %></h1>
+
+<!-- Gender Filter -->
+<div class="mb-4">
+  <form class="d-flex gap-2 align-items-end" action="/" method="get">
+    <div class="flex-grow-1">
+      <label class="form-label text-light">Gender</label>
+      <select name="category" class="form-select bg-dark text-light border-secondary">
+        <option value="">All</option>
+        <option value="Men" <%= category === "Men" ? "selected" : "" %>>Men</option>
+        <option value="Women" <%= category === "Women" ? "selected" : "" %>>Women</option>
+      </select>
+    </div>
+    <div>
+      <button class="btn btn-pink" type="submit">Filter</button>
+    </div>
+    <% if (category) { %>
+    <div>
+      <a class="btn btn-outline-secondary" href="/">Reset</a>
+    </div>
+    <% } %>
+  </form>
+</div>
+
+<span class="d-block text-center text-light mb-4">Showing page <%= page %> of <%= totalPages %> (<%= totalProducts %> products)</span>
+
+<% products.forEach(product => { %>
+<div class="row align-items-center mb-4 p-3 bg-dark rounded shadow-sm">
+  <div class="col-md-4 mb-3 mb-md-0 text-center">
+    <% if (product.image) { %>
+    <img 
+      src="/images/uploaded/<%= product.image %>" 
+      alt="<%= product.name %>" 
+      class="img-fluid rounded" 
+      style="max-height: 200px" 
+      onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='flex';"
+    />
+    <div class="bg-secondary rounded" style="height: 200px; display: none; align-items: center; justify-content: center;">
+      <span class="text-muted">Image not found</span>
+    </div>
+    <% } else { %>
+    <div class="bg-secondary rounded" style="height: 200px; display: flex; align-items: center; justify-content: center;">
+      <span class="text-muted">No Image</span>
+    </div>
+    <% } %>
+  </div>
+  <div class="col-md-5 text-light">
+    <h3 class="text-pink"><%= product.name %></h3>
+    <p><%= product.description || "No description" %></p>
+  </div>
+  <div class="col-md-3 text-center">
+    <a href="/add-cart/<%= product._id %>" class="btn btn-pink w-100 mb-3">Add To Cart</a>
+    <dl class="text-light">
+      <dt>Price</dt>
+      <dd>$<%= product.price %></dd>
+      <% if (product.color) { %>
+      <dt>Color</dt>
+      <dd><%= product.color %></dd>
+      <% } %>
+      <% if (product.department) { %>
+      <dt>Department</dt>
+      <dd><%= product.department %></dd>
+      <% } %>
+    </dl>
+  </div>
+</div>
+<% }) %>
+
+<!-- Pagination -->
+<% if (totalPages > 1) { %>
+<nav aria-label="Page navigation" class="mt-4">
+  <ul class="pagination justify-content-center">
+    <li class="page-item <%= page === 1 ? 'disabled' : '' %>">
+      <a class="page-link bg-dark text-pink border-pink" href="/?page=<%= page-1 %><%= category ? '&category=' + category : '' %>">Previous</a>
+    </li>
+    <% for(let i = 1; i <= totalPages; i++) { %>
+    <li class="page-item <%= page === i ? 'active' : '' %>">
+      <a class="page-link bg-dark text-pink border-pink" href="/?page=<%= i %><%= category ? '&category=' + category : '' %>"><%= i %></a>
+    </li>
+    <% } %>
+    <li class="page-item <%= page === totalPages ? 'disabled' : '' %>">
+      <a class="page-link bg-dark text-pink border-pink" href="/?page=<%= page+1 %><%= category ? '&category=' + category : '' %>">Next</a>
+    </li>
+  </ul>
+</nav>
+<% } %>

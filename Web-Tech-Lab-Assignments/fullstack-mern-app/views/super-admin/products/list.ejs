@@ -1,0 +1,56 @@
+<h2 class="text-pink mb-4">Products</h2>
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <a href="/super-admin/products/create" class="btn btn-pink">Create New Product</a>
+</div>
+
+<span class="d-block text-light mb-3">Page <%= page %> of <%= totalPages %> (<%= totalProducts %> products)</span>
+
+<div class="table-responsive">
+  <table class="table table-hover text-white">
+    <thead class="bg-dark text-pink">
+      <tr>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Color</th>
+        <th>Price</th>
+        <th>Description</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% products.forEach(product => { %>
+      <tr class="bg-secondary">
+        <td><%= product.name %></td>
+        <td><%= product.department || "-" %></td>
+        <td><%= product.color || "-" %></td>
+        <td>$<%= product.price %></td>
+        <td><%= product.description || "-" %></td>
+        <td>
+          <a href="/super-admin/products/edit/<%= product._id %>" class="btn btn-sm btn-pink me-2">Edit</a>
+          <a href="/super-admin/products/delete/<%= product._id %>" class="btn btn-sm btn-danger">Delete</a>
+        </td>
+      </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>
+
+<!-- Pagination -->
+<% if (totalPages > 1) { %>
+<nav aria-label="Page navigation" class="mt-4">
+  <ul class="pagination justify-content-center">
+    <li class="page-item <%= page === 1 ? 'disabled' : '' %>">
+      <a class="page-link bg-dark text-pink border-pink" href="/super-admin/products?page=<%= page-1 %>">Previous</a>
+    </li>
+    <% for(let i = 1; i <= totalPages; i++) { %>
+    <li class="page-item <%= page === i ? 'active' : '' %>">
+      <a class="page-link bg-dark text-pink border-pink" href="/super-admin/products?page=<%= i %>"><%= i %></a>
+    </li>
+    <% } %>
+    <li class="page-item <%= page === totalPages ? 'disabled' : '' %>">
+      <a class="page-link bg-dark text-pink border-pink" href="/super-admin/products?page=<%= page+1 %>">Next</a>
+    </li>
+  </ul>
+</nav>
+<% } %>

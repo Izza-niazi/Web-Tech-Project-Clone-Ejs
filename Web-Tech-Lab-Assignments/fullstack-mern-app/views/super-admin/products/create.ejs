@@ -1,0 +1,83 @@
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="card bg-dark p-4">
+        <h2 class="text-pink mb-4 text-center">Create New Product</h2>
+        <form
+          action="/super-admin/products/create"
+          method="POST"
+          enctype="multipart/form-data"
+        >
+          <div class="mb-3">
+            <label for="name" class="form-label text-pink">Product Name</label>
+            <input
+              type="text"
+              name="name"
+              class="form-control bg-secondary text-white"
+              required
+            />
+          </div>
+
+          <div class="mb-3">
+            <label for="price" class="form-label text-pink">Price</label>
+            <input
+              type="text"
+              name="price"
+              class="form-control bg-secondary text-white"
+              required
+            />
+          </div>
+
+          <div class="mb-3">
+            <label for="color" class="form-label text-pink">Color</label>
+            <input
+              type="text"
+              name="color"
+              class="form-control bg-secondary text-white"
+            />
+          </div>
+
+          <div class="mb-3">
+            <label for="department" class="form-label text-pink"
+              >Department</label
+            >
+            <input
+              type="text"
+              name="department"
+              class="form-control bg-secondary text-white"
+            />
+          </div>
+
+          <div class="mb-3">
+            <label for="description" class="form-label text-pink"
+              >Description</label
+            >
+            <textarea
+              name="description"
+              class="form-control bg-secondary text-white"
+              rows="3"
+            ></textarea>
+          </div>
+
+          <div class="mb-3">
+            <label for="image" class="form-label text-pink"
+              >Product Image</label
+            >
+            <input
+              type="file"
+              name="image"
+              class="form-control bg-secondary text-white"
+              accept="image/*"
+            />
+          </div>
+
+          <div class="d-grid">
+            <button type="submit" class="btn btn-pink btn-lg">
+              Create Product
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
